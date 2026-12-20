@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 44" width="720" height="44" role="img" aria-label="题记">
+  <defs>
+    <style>
+      .serif { font-family: "Songti SC", "Noto Serif SC", "STSong", "SimSun", Georgia, serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 0.9; }
+        50%, 100% { opacity: 0.08; }
+      }
+      .caret { animation: blink 1.05s infinite; }
+    </style>
+    <clipPath id="clip1">
+      <rect x="44" y="0" width="0" height="44">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite"
+          keyTimes="0;0.11;0.29;0.33;1"
+          values="0;228;228;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="44" y="0" width="0" height="44">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite"
+          keyTimes="0;0.333;0.45;0.62;0.663;1"
+          values="0;0;392;392;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="44" y="0" width="0" height="44">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite"
+          keyTimes="0;0.666;0.78;0.95;0.995;1"
+          values="0;0;260;260;0;0"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="719" height="43" rx="6" fill="#11141a" stroke="#262c36" stroke-width="1"/>
+  <circle cx="24" cy="22" r="3" fill="#a6342c" opacity="0.9"/>
+
+  <text x="44" y="27" fill="#e5e1d8" font-size="14" letter-spacing="1" class="serif" clip-path="url(#clip1)">物是人非事事休，欲语泪先流。</text>
+  <text x="44" y="27" fill="#e5e1d8" font-size="14" letter-spacing="1" class="serif" clip-path="url(#clip2)">XNU 移植 · 跨系统虚拟化 · Flutter 桌面与移动工具</text>
+  <text x="44" y="27" fill="#e5e1d8" font-size="14" letter-spacing="1" class="serif" clip-path="url(#clip3)">少些喧嚣，多写点自己顺手的东西。</text>
+
+  <rect x="44" y="14" width="1.6" height="16" fill="#a6342c" class="caret">
+    <animate attributeName="x" dur="18s" repeatCount="indefinite"
+      keyTimes="0;0.11;0.29;0.33;0.333;0.45;0.62;0.663;0.666;0.78;0.95;0.995;1"
+      values="44;272;272;44;44;436;436;44;44;304;304;44;44"/>
+  </rect>
+</svg>
