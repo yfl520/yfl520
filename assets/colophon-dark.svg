@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="丙午冬月十四 · 今日冬至 · 事事休 识">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="丙午冬月十五 · 冬至初过 · 事事休 识">
   <defs>
     <style>
       .serif { font-family: "Songti SC", "Noto Serif SC", "STSong", "SimSun", Georgia, serif; }
     </style>
   </defs>
   <line x1="0" y1="1" x2="900" y2="1" stroke="#262c36" stroke-width="1"/>
-  <text x="4" y="29" fill="#8b9099" font-size="13" letter-spacing="2.5" class="serif">丙午冬月十四 <tspan fill="#a6342c">·</tspan> 今日冬至</text>
+  <text x="4" y="29" fill="#8b9099" font-size="13" letter-spacing="2.5" class="serif">丙午冬月十五 <tspan fill="#a6342c">·</tspan> 冬至初过</text>
 
   <text x="866" y="29" text-anchor="end" fill="#8b9099" font-size="13" letter-spacing="2" class="serif">事事休 识</text>
   <g transform="translate(876, 14)">
